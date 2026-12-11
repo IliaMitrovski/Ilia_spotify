@@ -1,0 +1,28 @@
+{
+	"name": "app",
+	"version": "0.0.1",
+	"private": true,
+	"type": "module",
+	"imports": {
+		"#lib": "./src/lib/index.js",
+		"#lib/*": "./src/lib/*"
+	},
+	"scripts": {
+		"dev": "vite dev",
+		"build": "vite build",
+		"preview": "vite preview",
+		"prepare": "svelte-kit sync || echo ''"
+	},
+	"devDependencies": {
+		"@sveltejs/adapter-static": "^4.0.1",
+		"@sveltejs/kit": "^3.2.0",
+		"@sveltejs/vite-plugin-svelte": "^7.3.1",
+		"svelte": "^5.57.3",
+		"vite": "^8.3.8"
+	},
+	"dependencies": {
+		"@fontsource/cormorant-garamond": "^5.3.0",
+		"@fontsource/eb-garamond": "^5.3.0",
+		"d3": "^7.9.2"
+	}
+}

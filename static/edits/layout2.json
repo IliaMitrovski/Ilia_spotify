@@ -1,0 +1,465 @@
+{
+	"cols": 48,
+	"row": 17,
+	"lines": false,
+	"gap": 0,
+	"radius": 0,
+	"dither": false,
+	"page": "transparent",
+	"items": [
+		{
+			"id": "sky",
+			"type": "sky",
+			"x": 1,
+			"y": 1,
+			"w": 48,
+			"h": 59,
+			"z": 0,
+			"lines": [
+				[
+					"g1",
+					"g2"
+				],
+				[
+					"g2",
+					"f3"
+				],
+				[
+					"f3",
+					"g4"
+				],
+				[
+					"f3",
+					"g3"
+				],
+				[
+					"g3",
+					"f4"
+				],
+				[
+					"f4",
+					"f1"
+				],
+				[
+					"g3",
+					"f2"
+				],
+				[
+					"f4",
+					"f5"
+				]
+			]
+		},
+		{
+			"id": "v1",
+			"type": "video",
+			"clip": 0,
+			"x": 16,
+			"y": 18,
+			"w": 12,
+			"h": 15,
+			"z": 1
+		},
+		{
+			"id": "v2",
+			"type": "video",
+			"clip": 1,
+			"x": 34,
+			"y": 8,
+			"w": 8,
+			"h": 12,
+			"z": 1
+		},
+		{
+			"id": "v3",
+			"type": "video",
+			"clip": 2,
+			"x": 5,
+			"y": 32,
+			"w": 6,
+			"h": 18,
+			"z": 1
+		},
+		{
+			"id": "v4",
+			"type": "video",
+			"clip": 3,
+			"x": 31,
+			"y": 36,
+			"w": 9,
+			"h": 10,
+			"z": 1
+		},
+		{
+			"id": "v5",
+			"type": "video",
+			"clip": 4,
+			"x": 42,
+			"y": 24,
+			"w": 6,
+			"h": 14,
+			"z": 1
+		},
+		{
+			"id": "v6",
+			"type": "video",
+			"clip": 5,
+			"x": 5,
+			"y": 8,
+			"w": 9,
+			"h": 12,
+			"z": 1
+		},
+		{
+			"id": "v7",
+			"type": "video",
+			"clip": 6,
+			"x": 15,
+			"y": 43,
+			"w": 8,
+			"h": 11,
+			"z": 1
+		},
+		{
+			"id": "v8",
+			"type": "video",
+			"clip": 7,
+			"x": 18,
+			"y": 6,
+			"w": 10,
+			"h": 9,
+			"z": 1
+		},
+		{
+			"id": "v9",
+			"type": "video",
+			"clip": 8,
+			"x": 38,
+			"y": 48,
+			"w": 9,
+			"h": 8,
+			"z": 1
+		},
+		{
+			"id": "e1",
+			"type": "edl",
+			"x": 42,
+			"y": 4,
+			"w": 7,
+			"h": 19,
+			"z": 1,
+			"tag": "jetzt",
+			"fs": 80
+		},
+		{
+			"id": "a1",
+			"type": "arrow",
+			"x": 2,
+			"y": 57,
+			"w": 2,
+			"h": 3,
+			"z": 1,
+			"href": "/",
+			"text": "←",
+			"label": "zurück"
+		},
+		{
+			"id": "g1",
+			"type": "fact",
+			"x": 5,
+			"y": 4,
+			"w": 5,
+			"h": 4,
+			"z": 1,
+			"tag": "Durchgehört",
+			"num": "81",
+			"txt": "Nächte, 0 bis 5 Uhr.",
+			"more": "81 Nächte mit mindestens 4,5 h Musik zwischen 0 und 5 Uhr. Die erste am 16.02.2020, die letzte am 18.03.2026.",
+			"bars": [
+				{
+					"l": "2022",
+					"v": 19,
+					"s": "19"
+				},
+				{
+					"l": "2023",
+					"v": 21,
+					"s": "21"
+				},
+				{
+					"l": "2025",
+					"v": 15,
+					"s": "15"
+				}
+			]
+		},
+		{
+			"id": "f1",
+			"type": "fact",
+			"x": 28,
+			"y": 6,
+			"w": 5,
+			"h": 4,
+			"z": 1,
+			"tag": "Art Pop",
+			"num": "48 %",
+			"txt": "nachts. Tagsüber 22 %.",
+			"more": "Fast die Hälfte der Nachtstunden ist Art Pop: 590 h. Davon 516 h Lana Del Rey, danach FKA twigs (26 h) und MARINA (15 h).",
+			"bars": [
+				{
+					"l": "nachts",
+					"v": 48,
+					"s": "48 %"
+				},
+				{
+					"l": "tagsüber",
+					"v": 22,
+					"s": "22 %"
+				}
+			]
+		},
+		{
+			"id": "g2",
+			"type": "fact",
+			"x": 5,
+			"y": 22,
+			"w": 5,
+			"h": 4,
+			"z": 1,
+			"tag": "Am Stück",
+			"num": "21",
+			"txt": "Nächte hintereinander. Insgesamt 1.140.",
+			"more": "Vom 8. bis 28. Mai 2020 lief jede Nacht nach Mitternacht Musik (mind. 10 min). Insgesamt 1.140 von 2.571 Nächten seit 2019."
+		},
+		{
+			"id": "f4",
+			"type": "fact",
+			"x": 29,
+			"y": 21,
+			"w": 5,
+			"h": 4,
+			"z": 1,
+			"tag": "0–5 Uhr",
+			"num": "1.578 h",
+			"txt": "seit 2019.",
+			"more": "1.578 von 11.336 Stunden seit 2019 liefen zwischen 0 und 5 Uhr, also 14 %. Je später, desto weniger.",
+			"bars": [
+				{
+					"l": "0 Uhr",
+					"v": 530,
+					"s": "530 h"
+				},
+				{
+					"l": "1 Uhr",
+					"v": 392,
+					"s": "392 h"
+				},
+				{
+					"l": "2 Uhr",
+					"v": 278,
+					"s": "278 h"
+				},
+				{
+					"l": "3 Uhr",
+					"v": 211,
+					"s": "211 h"
+				},
+				{
+					"l": "4 Uhr",
+					"v": 163,
+					"s": "163 h"
+				}
+			]
+		},
+		{
+			"id": "f3",
+			"type": "fact",
+			"x": 12,
+			"y": 34,
+			"w": 5,
+			"h": 4,
+			"z": 1,
+			"tag": "Electropop",
+			"num": "7 %",
+			"txt": "nachts. Tagsüber 19 %.",
+			"more": "Tagsüber fast jede fünfte Stunde, nachts kaum. Nachts am häufigsten: Tove Lo (16 h), Kesha (13 h), Lady Gaga (12 h).",
+			"bars": [
+				{
+					"l": "nachts",
+					"v": 7,
+					"s": "7 %"
+				},
+				{
+					"l": "tagsüber",
+					"v": 19,
+					"s": "19 %"
+				}
+			]
+		},
+		{
+			"id": "g3",
+			"type": "fact",
+			"x": 22,
+			"y": 35,
+			"w": 5,
+			"h": 4,
+			"z": 1,
+			"tag": "Fr + Sa",
+			"num": "47 %",
+			"txt": "aller Nachtstunden.",
+			"more": "Die Nächte auf Samstag und Sonntag haben 735 von 1.578 Nachtstunden: 2 von 7 Nächten, 47 % der Zeit.",
+			"bars": [
+				{
+					"l": "Mo",
+					"v": 171,
+					"s": "171 h"
+				},
+				{
+					"l": "Di",
+					"v": 201,
+					"s": "201 h"
+				},
+				{
+					"l": "Mi",
+					"v": 141,
+					"s": "141 h"
+				},
+				{
+					"l": "Do",
+					"v": 157,
+					"s": "157 h"
+				},
+				{
+					"l": "Fr",
+					"v": 372,
+					"s": "372 h"
+				},
+				{
+					"l": "Sa",
+					"v": 363,
+					"s": "363 h"
+				},
+				{
+					"l": "So",
+					"v": 173,
+					"s": "173 h"
+				}
+			]
+		},
+		{
+			"id": "f5",
+			"type": "fact",
+			"x": 42,
+			"y": 40,
+			"w": 5,
+			"h": 4,
+			"z": 1,
+			"tag": "Ethel Cain",
+			"num": "45 %",
+			"txt": "nachts.",
+			"more": "62 von 139 h mit Ethel Cain liefen zwischen 0 und 5 Uhr. Von allen Acts mit über 100 h ist das der höchste Nachtanteil.",
+			"bars": [
+				{
+					"l": "Ethel Cain",
+					"v": 45,
+					"s": "45 %"
+				},
+				{
+					"l": "Jesse Jo Stark",
+					"v": 39,
+					"s": "39 %"
+				},
+				{
+					"l": "Lana Del Rey",
+					"v": 35,
+					"s": "35 %"
+				},
+				{
+					"l": "Taylor Swift",
+					"v": 28,
+					"s": "28 %"
+				}
+			]
+		},
+		{
+			"id": "g4",
+			"type": "fact",
+			"x": 5,
+			"y": 51,
+			"w": 5,
+			"h": 4,
+			"z": 1,
+			"tag": "Anteil nachts",
+			"num": "17 %",
+			"txt": "2025. 2019: 6 %.",
+			"more": "Anteil der Nacht (0–5 Uhr) an der Hörzeit, pro Jahr.",
+			"bars": [
+				{
+					"l": "2019",
+					"v": 6,
+					"s": "6 %"
+				},
+				{
+					"l": "2020",
+					"v": 12,
+					"s": "12 %"
+				},
+				{
+					"l": "2021",
+					"v": 10,
+					"s": "10 %"
+				},
+				{
+					"l": "2022",
+					"v": 16,
+					"s": "16 %"
+				},
+				{
+					"l": "2023",
+					"v": 18,
+					"s": "18 %"
+				},
+				{
+					"l": "2024",
+					"v": 12,
+					"s": "12 %"
+				},
+				{
+					"l": "2025",
+					"v": 17,
+					"s": "17 %"
+				},
+				{
+					"l": "2026",
+					"v": 14,
+					"s": "14 %"
+				}
+			]
+		},
+		{
+			"id": "f2",
+			"type": "fact",
+			"x": 25,
+			"y": 48,
+			"w": 5,
+			"h": 4,
+			"z": 1,
+			"tag": "Indie",
+			"num": "19 %",
+			"txt": "nachts. Tagsüber 8 %.",
+			"more": "Indie ist nachts mehr als doppelt so stark wie tagsüber. Am meisten: Ethel Cain (62 h), Mazzy Star (46 h), Mitski (27 h).",
+			"bars": [
+				{
+					"l": "nachts",
+					"v": 19,
+					"s": "19 %"
+				},
+				{
+					"l": "tagsüber",
+					"v": 8,
+					"s": "8 %"
+				}
+			]
+		}
+	]
+}
