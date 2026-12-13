@@ -24,6 +24,7 @@ jobs:
       - run: npm run build
         env:
           BASE_PATH: /${{ github.event.repository.name }}
+          VITE_CLIPS: "1" # online: eigene Clips statt YouTube (keine Werbung)
       - uses: actions/upload-pages-artifact@v3
         with:
           path: build

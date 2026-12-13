@@ -10,6 +10,7 @@
 	// Player spult PREP s vor dem Ende auf (Einstieg − PREP), spielt stumm vor (das Symbol verschwindet
 	// in der Zeit) und ist genau am Ende beim Einstieg – dann wird umgeschaltet.
 	import { onMount } from 'svelte';
+	import { useClips, ClipPlayer, STATE } from './clipPlayer.js';
 
 	let { id, start = 0, end = 20, label = '', mood = 'day', next = null, zoom = null, delay = 0 } = $props();
 	// zoom: stärker anschneiden, z. B. bei Videos mit eingebauten schwarzen Balken (Standard 1,35)
@@ -17,9 +18,9 @@
 	// mood 'dream' (Seite zwei): der Ton blendet beim Weitergeben weich über (FADE s) statt hart umzuschalten.
 	// svelte-ignore state_referenced_locally
 	const FADE = mood === 'dream' ? 3 : 0;
-	const LEAD = 4; // Vorlauf beim ersten Start, damit YouTubes Start-Einblendung nicht zu sehen ist
+	const LEAD = useClips ? 0.5 : 4; // Vorlauf beim ersten Start, damit YouTubes Start-Einblendung nicht zu sehen ist
 	// YouTube springt beim Start oft auf ein späteres Schlüsselbild – deshalb erst zeigen, wenn das Video HIDE ms am Stück läuft.
-	const HIDE = 3800;
+	const HIDE = useClips ? 400 : 3800; // eigene Clips haben keine YouTube-Einblendung
 	const PREP = 6; // so viele Sekunden vor dem Ende startet der verdeckte Player seinen Vorlauf
 	const CUE = 4.5; // so viele Sekunden vor der Ton-Übergabe bereitet das nächste Video seinen Einstieg vor
 
@@ -27,7 +28,7 @@
 	const hosts = [null, null];
 	const players = [null, null];
 	const since = [0, 0]; // seit wann der jeweilige Player ohne Unterbrechung läuft (0 = gerade nicht)
-	const CLEAN = 3000; // so lange muss der verdeckte Player laufen, bevor er gezeigt wird (YouTube-Symbol ist dann weg)
+	const CLEAN = useClips ? 0 : 3000; // so lange muss der verdeckte Player laufen, bevor er gezeigt wird (YouTube-Symbol ist dann weg)
 	let active = $state(0); // welcher Player gerade oben liegt
 	const P = () => players[active];
 	const other = () => players[1 - active];
@@ -112,7 +113,8 @@
 	function boot() {
 		if (started) return;
 		started = true;
-		loadApi().then(() => create(0, true));
+		if (useClips) create(0, true);
+		else loadApi().then(() => create(0, true));
 	}
 
 	function loadApi() {
@@ -132,7 +134,7 @@
 	}
 
 	function create(k, first) {
-		const pl = new window.YT.Player(hosts[k], {
+		const pl = new (useClips ? ClipPlayer : window.YT.Player)(hosts[k], {
 			videoId: id,
 			host: 'https://www.youtube-nocookie.com',
 			playerVars: {
@@ -152,7 +154,7 @@
 					}
 				},
 				onStateChange: (e) => {
-					const YTS = window.YT.PlayerState;
+					const YTS = useClips ? STATE : window.YT.PlayerState;
 					if (e.data === YTS.PLAYING) since[k] ||= performance.now();
 					else since[k] = 0;
 					if (k === active && !ready) {
@@ -330,7 +332,8 @@
 	.layer { position: absolute; inset: 0; z-index: 1; }
 	.layer.on { z-index: 2; }
 	/* Video füllt den Kasten (zuschneiden wie object-fit: cover) */
-	.frame :global(iframe) {
+	.frame :global(iframe),
+	.frame :global(video) {
 		position: absolute;
 		top: 50%;
 		left: 50%;
